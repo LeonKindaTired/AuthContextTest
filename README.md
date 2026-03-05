@@ -24,7 +24,7 @@ You've been handed a production `AuthContext.tsx` from a real platform. Over tim
 
 ```bash
 git clone <this-repo-url>
-cd authcontext-challenge
+cd auth-context
 ```
 
 ### 2. Install dependencies
